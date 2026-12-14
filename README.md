@@ -1,16 +1,21 @@
-## Hi there 👋
+# Marco Ma
 
-<!--
-**marcoma1995/marcoma1995** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Senior data scientist based in London — 6+ years in healthcare and
+insurance analytics: fraud detection, NLP and GenAI. Inventor of the
+granted patent "Treatment Identification Model" (2023); fraud models
+with over US$8m in validated claims savings.
 
-Here are some ideas to get you started:
+## Open source
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **[placesmith](https://github.com/marcoma1995/London-places-toolkit)**
+  — verify and enrich local place lists (restaurants, shops, venues)
+  against the Google Places API (New): fuzzy name matching,
+  opening-hours parsing and distances. On PyPI: `pip install placesmith`.
+  MIT-licensed, 23 unit tests, no network needed to run the test suite.
+
+## Background
+
+- MSc Economics (Microeconomics), University of Bonn
+- B.S.Sc. Economics, CUHK (New Asia College)
+
+Python · SQL · machine learning · data quality tooling
